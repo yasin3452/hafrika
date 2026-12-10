@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function(){var u=navigator.userAgent||"",q=location.search||"";
+if(q.indexOf("sayfa")>-1)return;
+var src=(q.match(/[?&]k=([a-z0-9_-]+)/i)||[])[1]||"link";
+if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){location.replace("https://apps.apple.com/tr/app/hafrika-word-puzzle/id6833067481?ct="+src);}
+else if(/Android/i.test(u)){location.replace("https://play.google.com/store/apps/details?id=com.hafrika.hafrika&referrer=utm_source%3D"+src);}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hafrika: kelime bulmaca</title>
+<meta property="og:title" content="Hafrika: Harfleri çöz, kelimeyi bul">
+<meta property="og:description" content="Ücretsiz Türkçe kelime bulmaca. App Store ve Google Play’de.">
+<meta property="og:image" content="https://yasin3452.github.io/hafrika/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#d4f1f2;--ink:#172b35;--muted:#56666b;--violet:#7053df;--gold:#f5c863;--card:#fffdfa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+main{max-width:620px;margin:0 auto;padding:34px 18px 44px;text-align:center}
+.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 16px 40px rgba(60,40,140,.25)}
+h1{font-weight:900;font-size:clamp(34px,8vw,46px);line-height:1.05;margin:16px 0 6px}
+.sub{color:var(--muted);margin:0 auto 24px;max-width:28em;font-weight:600}
+.stores{display:grid;gap:12px;width:min(100%,380px);margin:0 auto}
+.store{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:18px;padding:12px 18px;min-height:64px;text-align:left;box-shadow:0 4px 0 #c5dcdc}
+.store svg{flex:none;width:30px;height:30px;fill:currentColor}
+.store small{display:block;font-size:13px;color:var(--muted);line-height:1.2;font-weight:600}
+.store b{display:block;font-size:19px;font-weight:900;line-height:1.25}
+.store.me{background:var(--violet);color:#fff;box-shadow:0 4px 0 #4b33a8}.store.me small{color:#e4dcff}
+.store:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px -18px 0;padding:4px 18px 10px}
+.shots img{flex:none;width:min(60vw,190px);height:auto;border-radius:18px;scroll-snap-align:center;box-shadow:0 8px 24px rgba(23,43,53,.15)}
+@media(min-width:640px){.shots{justify-content:center;overflow:visible}}
+.feat{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.feat li{background:var(--card);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:800}
+.qr{margin:30px auto 0;display:inline-flex;align-items:center;gap:16px;text-align:left;background:var(--card);border-radius:18px;padding:14px 18px}
+.qr img{width:100px;height:100px}
+.qr p{margin:0;font-size:15px;color:var(--muted);max-width:14em;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="Hafrika simgesi">
+  <h1>Harfleri çöz.<br>Kendini şaşırt.</h1>
+  <p class="sub">Hafrika ücretsiz bir Türkçe kelime bulmaca. Her gün herkes aynı 6 kelimeyi çözüyor.</p>
+  <div class="stores">
+    <a class="store" id="ios" href="https://apps.apple.com/tr/app/hafrika-word-puzzle/id6833067481?ct=link">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
+      <span><small>iPhone ve iPad için</small><b>App Store’dan indir</b></span>
+    </a>
+    <a class="store" id="android" href="https://play.google.com/store/apps/details?id=com.hafrika.hafrika&amp;referrer=utm_source%3Dlink">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.6-9.7-9.6-9.7zm10.6 10.7 2.7 2.7-11.4 6.5c-.4.2-.8.3-1.1.2L14.2 13zm3.9-3.9 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.9-2.9 2.9-2.8zM4.4 1.6c.3-.1.7 0 1.1.2l11.4 6.5-2.7 2.7L4.4 1.6z"/></svg>
+      <span><small>Android telefonlar için</small><b>Google Play’den indir</b></span>
+    </a>
+  </div>
+  <div class="shots" aria-label="Oyun ekranları">
+    <img src="ss1.jpg" alt="Hafrika ana sayfa ve günün bulmacası" loading="lazy">
+    <img src="ss2.jpg" alt="Oyun ekranı" loading="lazy">
+    <img src="ss3.jpg" alt="Doğru kelime ekranı" loading="lazy">
+  </div>
+  <ul class="feat"><li>Günün bulmacası</li><li>Online düello</li><li>Lig</li><li>Takım modu</li><li>27 tema</li></ul>
+  <div class="qr"><img src="qr.png" alt="Bu sayfanın karekodu"><p>Bilgisayardan bakıyorsanız karekodu telefonunuzla okutun.</p></div>
+</main>
+<script>
+{const u=navigator.userAgent||'';
+if(/iPhone|iPad|iPod/i.test(u))document.getElementById('ios').classList.add('me');
+else if(/Android/i.test(u)){const a=document.getElementById('android'),i=document.getElementById('ios');a.classList.add('me');a.parentNode.insertBefore(a,i)}}
+</script>
+</body>
+</html>
